@@ -4,6 +4,12 @@ Este projeto demonstra o uso do **padrão de projeto Flyweight** em Java, aplica
 
 ## 📌 Estrutura
 
+
+  ***DIAGRAMA DE CLASSES***
+
+  <img width="1987" height="1179" alt="597875577-9eb10c1b-13c5-4649-953d-541180105220" src="https://github.com/user-attachments/assets/44865199-187d-4b7f-a3ef-4fe3d29f220c" />
+
+
 - **Classe**
   - `Categoria` → representa a categoria de um produto, com nome e descrição.
 
